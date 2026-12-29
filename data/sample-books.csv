@@ -1,0 +1,4 @@
+isbn,title,author,category,publisher,year,shelf,copiesTotal
+9780000000019,"Sample CSV Book One",Demo Author,Fiction,Sample Press,2025,Z-1,2
+9780000000026,"Sample CSV Book, Two",Demo Writer,Science,Sample Press,2025,Z-2,2
+9780000000033,"Sample CSV Book Three",Demo Author,Management,Sample Press,2025,Z-3,2

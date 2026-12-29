@@ -1,0 +1,22 @@
+/* Phones: each table row becomes a card */
+@media (max-width: 720px) {
+  thead { display: none; }
+  table, tbody, tr, td { display: block; width: 100%; }
+  tr { border: 1px solid var(--line); border-radius: 8px; margin-bottom: .6rem; }
+  td { display: flex; justify-content: space-between; gap: 1rem; text-align: right; overflow-wrap: anywhere; }
+  td::before { content: attr(data-label); font-weight: 600; text-align: left; }
+  td.empty::before { content: ""; }
+}
+
+@media print {
+  :root[data-theme="dark"] { --surface: #fff; --text: #000; --muted: #444; --line: #ccc; --head: #eee; --brand: #175e54; }
+  header, .no-print, #toast, .btn { display: none !important; }
+  body { background: #fff; }
+  .card { border: 0; }
+  /* When one report's Print button is used, hide the other reports */
+  main:has(.printing) .report:not(.printing), main:has(.printing) > h1 { display: none; }
+}
+
+@media print {
+  #card { width: 86mm; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
